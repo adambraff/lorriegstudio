@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lorrie G Studio — Residential Interior Design, Providence RI</title>
+<meta name="description" content="Lorrie G Studio is a residential interior design practice in Providence, Rhode Island. Full-room design, furnishing and sourcing, and renovation consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #FBFAF7;
+    --ink: #22201C;
+    --muted: #6E6961;
+    --line: #E3DFD7;
+    --accent: #6D6B4F;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Karla', sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px; }
+
+  header { padding: 96px 0 0; text-align: center; }
+  .eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 500;
+  }
+  h1 {
+    font-family: 'Marcellus', serif;
+    font-weight: 400;
+    font-size: clamp(40px, 7vw, 64px);
+    letter-spacing: 0.04em;
+    margin: 20px 0 10px;
+  }
+  .discipline {
+    font-family: 'Marcellus', serif;
+    font-size: 20px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+  }
+
+  .elevation { display: block; width: 100%; max-width: 860px; margin: 56px auto 0; }
+  .elevation line, .elevation rect, .elevation path {
+    stroke: var(--line);
+    stroke-width: 1;
+    fill: none;
+    vector-effect: non-scaling-stroke;
+  }
+  .elevation .em { stroke: var(--accent); opacity: 0.55; }
+
+  main section { padding: 72px 0 0; }
+  .statement p {
+    font-size: 19px;
+    line-height: 1.75;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  .statement p + p { margin-top: 1.2em; }
+
+  .gallery { max-width: 980px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+  .gallery .grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 14px;
+  }
+  .gallery img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .g-wide { grid-column: span 4; aspect-ratio: 3 / 2; }
+  .g-tall { grid-column: span 2; aspect-ratio: 3 / 4; }
+  .g-band { grid-column: span 6; aspect-ratio: 21 / 9; }
+  .gallery figcaption {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .services { padding-bottom: 8px; }
+  .services .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    margin-top: 8px;
+  }
+  .service { border-top: 1px solid var(--line); padding-top: 20px; }
+  .service h2 {
+    font-family: 'Marcellus', serif;
+    font-weight: 400;
+    font-size: 19px;
+    letter-spacing: 0.02em;
+    margin-bottom: 8px;
+  }
+  .service p { font-size: 15px; color: var(--muted); }
+
+  .contact { text-align: center; padding-bottom: 96px; }
+  .contact .rule {
+    width: 48px; height: 1px; background: var(--accent);
+    margin: 0 auto 32px; opacity: 0.6;
+  }
+  .contact p { color: var(--muted); }
+  .contact a {
+    display: inline-block;
+    margin-top: 10px;
+    font-family: 'Marcellus', serif;
+    font-size: 22px;
+    letter-spacing: 0.03em;
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 2px;
+  }
+  .contact a:hover, .contact a:focus-visible { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0 40px;
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  @media (max-width: 640px) {
+    header { padding-top: 64px; }
+    main section { padding-top: 56px; }
+    .services .grid { grid-template-columns: 1fr; gap: 28px; }
+    .gallery .grid { grid-template-columns: 1fr; gap: 12px; }
+    .g-wide, .g-tall, .g-band { grid-column: span 1; aspect-ratio: 3 / 2; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    header, main section, footer {
+      animation: rise 0.7s ease both;
+    }
+    main section:nth-child(1) { animation-delay: 0.1s; }
+    main section:nth-child(2) { animation-delay: 0.18s; }
+    main section:nth-child(3) { animation-delay: 0.26s; }
+    main section:nth-child(4) { animation-delay: 0.34s; }
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: none; }
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <p class="eyebrow">Providence &middot; Rhode Island</p>
+  <h1>Lorrie G Studio</h1>
+  <p class="discipline">Residential Interior Design</p>
+
+  <!-- Wall elevation: cornice, paneled field, chair rail, cased door -->
+  <svg class="elevation" viewBox="0 0 860 240" role="img" aria-label="Line drawing of an interior wall elevation with panel molding and a cased doorway">
+    <!-- floor & ceiling -->
+    <line x1="0" y1="18" x2="860" y2="18"/>
+    <line x1="0" y1="230" x2="860" y2="230"/>
+    <!-- cornice -->
+    <line x1="0" y1="30" x2="860" y2="30"/>
+    <line x1="0" y1="36" x2="860" y2="36" class="em"/>
+    <!-- chair rail -->
+    <line x1="0" y1="150" x2="560" y2="150"/>
+    <line x1="0" y1="156" x2="560" y2="156"/>
+    <!-- baseboard -->
+    <line x1="0" y1="216" x2="860" y2="216"/>
+    <!-- upper panels -->
+    <rect x="36" y="56" width="150" height="72"/>
+    <rect x="44" y="64" width="134" height="56" class="em"/>
+    <rect x="222" y="56" width="150" height="72"/>
+    <rect x="230" y="64" width="134" height="56" class="em"/>
+    <rect x="408" y="56" width="116" height="72"/>
+    <rect x="416" y="64" width="100" height="56" class="em"/>
+    <!-- wainscot panels -->
+    <rect x="36" y="172" width="150" height="30"/>
+    <rect x="222" y="172" width="150" height="30"/>
+    <rect x="408" y="172" width="116" height="30"/>
+    <!-- cased door opening -->
+    <rect x="580" y="52" width="120" height="178"/>
+    <rect x="590" y="62" width="100" height="168" class="em"/>
+    <line x1="596" y1="140" x2="684" y2="140"/>
+    <circle cx="676" cy="152" r="2.5" stroke="var(--accent)" fill="none"/>
+    <!-- right panel beyond door -->
+    <rect x="736" y="56" width="92" height="72"/>
+    <rect x="736" y="172" width="92" height="44"/>
+  </svg>
+</header>
+
+<main>
+  <section class="statement wrap">
+    <p>Lorrie G Studio is a residential interior design practice on the East Side of Providence.</p>
+  </section>
+
+  <section class="gallery">
+    <figure>
+      <div class="grid">
+        <img class="g-wide" src="images/room-01.jpg" alt="Living room with fireplace and layered seating" loading="lazy">
+        <img class="g-tall" src="images/room-02.jpg" alt="Interior detail with natural light" loading="lazy">
+        <img class="g-tall" src="images/room-03.jpg" alt="Interior detail with furnishings" loading="lazy">
+        <img class="g-wide" src="images/room-04.jpg" alt="Sitting room with windows and upholstered seating" loading="lazy">
+        <img class="g-band" src="images/room-05.jpg" alt="Open living space" loading="lazy">
+      </div>
+      <figcaption>Selected rooms</figcaption>
+    </figure>
+  </section>
+
+  <section class="services wrap">
+    <div class="grid">
+      <div class="service">
+        <h2>Room &amp; Home Design</h2>
+        <p>Concept through installation: layouts, palettes, and finished rooms.</p>
+      </div>
+      <div class="service">
+        <h2>Furnishing &amp; Sourcing</h2>
+        <p>Furniture, lighting, and textiles drawn from trade and retail sources.</p>
+      </div>
+      <div class="service">
+        <h2>Renovation Consultation</h2>
+        <p>Finishes, fixtures, and layout decisions, coordinated with your architect or contractor.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact wrap">
+    <div class="rule"></div>
+    <p>New projects begin with a conversation.</p>
+    <a href="mailto:info@lorriegstudio.com">info@lorriegstudio.com</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Lorrie G Studio &middot; Providence, Rhode Island</div>
+</footer>
+
+</body>
+</html>
